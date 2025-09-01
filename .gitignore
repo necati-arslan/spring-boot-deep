@@ -1,0 +1,7 @@
+.target/
+.idea/
+*.iml
+.mvn/
+**/target/
+**/.DS_Store
+**/.env

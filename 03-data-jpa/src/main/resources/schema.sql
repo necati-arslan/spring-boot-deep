@@ -1,0 +1,1 @@
+-- örnek başlangıç verisi için kullanılabilir
